@@ -1,5 +1,5 @@
-# Arduino Sensor Project
-## arduinosensor.tumblr.com
+# [Arduino Sensor Project](http://arduinosensor.tumblr.com)
+## [arduinosensor.tumblr.com](http://arduinosensor.tumblr.com)
 
 ***
 
